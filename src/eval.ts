@@ -27,15 +27,30 @@ const jobs = Array.from({ length: runs }, (_, run) => answers.map((a) => ({ a, r
 const results: unknown[] = [];
 let next = 0;
 let failures = 0;
+let retries = 0;
 
 async function worker() {
   while (next < jobs.length) {
     const { a, run } = jobs[next++];
     const question = questions.find((q) => q.id === a.questionId)!;
-    const calls: CallRecord[] = [];
-    const start = performance.now();
+    let calls: CallRecord[] = [];
+    let start = performance.now();
     try {
-      const result = await callLog.run(calls, () => gradeAnswer(question, a.answer));
+      // Free-tier models often answer 503 "high demand" or 429. Wait and retry those so an
+      // overloaded API isn't counted as a wrong grade; latency is measured on the attempt that worked.
+      let result;
+      for (let attempt = 0; ; attempt++) {
+        calls = [];
+        start = performance.now();
+        try {
+          result = await callLog.run(calls, () => gradeAnswer(question, a.answer));
+          break;
+        } catch (err) {
+          if (attempt >= 5 || !/high demand|503|429|quota|RESOURCE_EXHAUSTED|UNAVAILABLE/i.test(String(err))) throw err;
+          retries++;
+          await new Promise((r) => setTimeout(r, 5000 * 2 ** attempt));
+        }
+      }
       results.push({
         id: a.id, questionId: a.questionId, split: split.get(a.id), run,
         professorScore: a.professorScore, aiScore: result.score, raw: result.raw,
@@ -63,4 +78,4 @@ writeFileSync(
   file,
   JSON.stringify({ tag: args.tag, model: process.env.MODEL, runs, split: args.split, date: new Date().toISOString(), results }, null, 2),
 );
-console.log(`\nGraded ${results.length} (${failures} errors) in ${((Date.now() - started) / 1000).toFixed(0)}s. Saved to ${file}`);
+console.log(`\nGraded ${results.length} (${failures} errors, ${retries} retries) in ${((Date.now() - started) / 1000).toFixed(0)}s. Saved to ${file}`);
