@@ -7,7 +7,7 @@
 - **Split:** 30 dev / 30 held-out answers, stratified by question and score. I tuned only on dev.
 - **Runs:** 3 runs per answer on `gemini-3.5-flash-lite`. The repo's default 2.5-flash-lite returns 404 for new API keys.
 - **Cost** is Google's paid list price. My runs were on the free tier.
-- Reproduce: `npm run eval -- --split test --runs 3 --tag v2` then `npm run report -- results/v2.json`; `--answers eval/adversarial.jsonl` for the injection set.
+- Reproduce: `npm run eval -- --split test --runs 3 --tag v2` then `npm run report -- results/v2.json`; `--answers eval/adversarial.jsonl` for the injection set. Raw results for every number here: `results/` (see `results/README.md`).
 
 ## Starting point (original grader)
 - **All 60 answers:** exact **49%**, ±1 90%, QWK 0.72, bias **+0.30** (too generous).
