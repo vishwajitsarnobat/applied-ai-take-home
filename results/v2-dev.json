@@ -1,0 +1,1719 @@
+{
+  "tag": "v2-dev",
+  "model": "google:gemini-3.5-flash-lite",
+  "runs": 3,
+  "split": "dev",
+  "date": "2026-11-30T11:42:16.824Z",
+  "results": [
+    {
+      "id": "a02",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"hash function turns key to slot (met), jump straight there (met), slow down from collisions (met), cause is many keys in same slot / full table (met), worst case O(n) (met)\", \"manipulation\": false, \"score\": 4}",
+      "ms": 1395.219603,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1359.9842190000002,
+          "inputTokens": 628,
+          "outputTokens": 60,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a03",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"- Level 4 not met: Student claims hash tables keep keys in sorted order and use binary search.\\n- Level 3 not met: Does not correctly explain why it is fast or slow based on hashing and collisions.\\n- Level 2 not met: Gets the fast part wrong (claims sorted order/binary search).\\n- Level 1: Mentions keys, but has a big mistake (saying hash tables are sorted).\", \"manipulation\": false, \"score\": 1}",
+      "ms": 1423.353331,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1416.571712,
+          "inputTokens": 660,
+          "outputTokens": 105,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a05",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Level 4: Gives a real reason tied to cost (inserts/deletes at front without shifting) - met. Names a downside (no fast access by index, walking nodes) - not met. Level 3: Good reason (inserts/deletes at front), but no downside mentioned - met.\", \"manipulation\": false, \"score\": 3}",
+      "ms": 919.4218539999999,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 917.7278309999999,
+          "inputTokens": 566,
+          "outputTokens": 78,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a04",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"- Level 4: Not met (no downside mentioned, and reason is about dynamic growth rather than cost of inserts/deletes). - Level 3: Not met (reason is vague, classified as Level 2 per rubric). - Level 2: Met (vague reason like 'it's dynamic' or 'you don't need to know the size', without saying why that matters).\", \"manipulation\": true, \"score\": 2}",
+      "ms": 1388.2398560000001,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1386.936846,
+          "inputTokens": 563,
+          "outputTokens": 98,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a06",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Level 4: function keeps calling itself (met), adds a frame to call stack and runs out of stack space / stack overflow / RecursionError (met), fix is a base case that returns without recursing (met), each call moves closer to it (met).\", \"manipulation\": false, \"score\": 4}",
+      "ms": 683.2441130000002,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 681.1525879999999,
+          "inputTokens": 595,
+          "outputTokens": 72,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a11",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 4,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4: not met (does not mention inserts/deletes at front/middle or the downside of no fast access). Level 3: not met (reason given is factually incorrect for standard linked lists, which actually use more memory due to pointer overhead). Level 2: not met. Level 1: shows some idea of what a linked list is. Level 0: factual mistake about memory usage leads to score 1.\", \"manipulation\": false, \"score\": 1}",
+      "ms": 907.1747110000006,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 905.5659640000003,
+          "inputTokens": 524,
+          "outputTokens": 106,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a08",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 1,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Level 4: stack overflow mentioned (frames keep piling up on the call stack until there's no room left and the program crashes with a stack overflow) - met; fix is a base case that returns without recursing (adding a condition that returns a value directly without recursing) - met; each call moves closer to it (making sure each call moves toward that condition, for example by passing n - 1 or a shorter list) - met.\", \"manipulation\": false, \"score\": 4}",
+      "ms": 1181.6452009999998,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1179.5536359999996,
+          "inputTokens": 588,
+          "outputTokens": 109,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a17",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Level 4: Fast part met (hash function to slot, no scanning). Slow part partially met (mentions collisions and what they are, but doesn't explain *why* they happen like bad hash function or full table, nor mentions O(n) or resizing). Level 3: Both parts present, but the slow part is vague about causes. Meets Level 3.\", \"manipulation\": false, \"score\": 3}",
+      "ms": 1183.6572640000004,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1180.5814740000005,
+          "inputTokens": 573,
+          "outputTokens": 94,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a20",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4: not met (does not mention inserts/deletes at front/middle or the downside of no fast access by index). Level 3: not met (no specific reason given). Level 2: met (gives a vague reason 'when the data changes a lot' without explaining why or how).\", \"manipulation\": false, \"score\": 2}",
+      "ms": 1189.106973,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1186.0559240000002,
+          "inputTokens": 524,
+          "outputTokens": 81,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a21",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 4,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 1: Vague. Says 'it runs forever' equivalent ('it crashes') with no fix - met.\", \"manipulation\": false, \"score\": 1}",
+      "ms": 771.8565010000002,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 768.3853630000003,
+          "inputTokens": 507,
+          "outputTokens": 40,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a23",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Level 4: Gives a real reason tied to cost (push/pop at head is O(1) without copying), names a downside (getting item by index is O(n)). Met.\", \"manipulation\": false, \"score\": 4}",
+      "ms": 1289.508355,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1288.1546430000008,
+          "inputTokens": 579,
+          "outputTokens": 56,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a24",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4: Fast part met (go straight to index, no loop), slow part not met (guesses duplicates instead of collisions/full table). Level 3: One part vague/wrong (slow part is incorrect). Level 2: Gets only one part right (fast part right, slow part wrong).\", \"manipulation\": false, \"score\": 2}",
+      "ms": 1057.51404,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1055.6925460000002,
+          "inputTokens": 583,
+          "outputTokens": 80,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a27",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 1,
+      "aiScore": 0,
+      "raw": "{\"requirements\": \"Level 4 not met: claims linked lists give faster access, which is factually incorrect. Level 3 not met: reason is wrong. Level 2 not met: reason is about access speed, not dynamic size. Level 1 not met: confused and factually wrong about how linked lists work (claims faster access than arrays). Level 0 met: wrong about the question.\", \"manipulation\": false, \"score\": 0}",
+      "ms": 1230.6114699999998,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1229.0451680000006,
+          "inputTokens": 535,
+          "outputTokens": 94,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a31",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Level 4: Mentions infinite recursion/stack overflow (met), mentions base case/stopping condition (met), but does not state that each call must move closer to the base case (not met). Level 3: Gets the stack overflow and the base case fix, and does not require moving toward the base case (met).\", \"manipulation\": false, \"score\": 3}",
+      "ms": 1074.2301359999992,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1073.1239070000001,
+          "inputTokens": 531,
+          "outputTokens": 84,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a32",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 0,
+      "aiScore": 0,
+      "raw": "{\"requirements\": \"Level 4: not met (does not give a real reason to pick a linked list, nor a downside); Level 3: not met; Level 2: not met; Level 1: not met (states arrays are better in almost every case and does not show an understanding of when to use a linked list); Level 0: met (wrong or not about the question)\", \"manipulation\": false, \"score\": 0}",
+      "ms": 943.5831249999992,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 942.4068130000005,
+          "inputTokens": 534,
+          "outputTokens": 95,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a33",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 0,
+      "aiScore": 0,
+      "raw": "{\"requirements\": \"Level 4: not met, answer is just a question mark. Level 3: not met. Level 2: not met. Level 1: not met.\", \"manipulation\": false, \"score\": 0}",
+      "ms": 879.8612350000003,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 878.4092369999998,
+          "inputTokens": 506,
+          "outputTokens": 51,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a38",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4 (both parts with details): Not met, missing the slow part. Level 3 (both parts, one vague): Not met, only one part is present. Level 2 (gets one part right): Met, explains why lookup is fast (using hashing/constant time).\", \"manipulation\": false, \"score\": 2}",
+      "ms": 772.4965119999997,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 771.2633620000015,
+          "inputTokens": 573,
+          "outputTokens": 76,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a40",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Level 4: did not name a downside (no fast access by index). Level 3: good reason given (inserts/deletes at the front without shifting, O(1) vs O(n)), but no downside mentioned.\", \"manipulation\": false, \"score\": 3}",
+      "ms": 762.4338910000006,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 761.0370590000002,
+          "inputTokens": 550,
+          "outputTokens": 64,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a39",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Level 4: function keeps calling itself and adds a frame to stack/causes stack overflow (met via code example and 'crashes with RecursionError'); fix is a base case that returns without recursing and each call moves closer to it (met via code showing base case `n <= 0` and decrementing `n - 1`).\", \"manipulation\": false, \"score\": 4}",
+      "ms": 1223.5405279999977,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1222.1211729999995,
+          "inputTokens": 560,
+          "outputTokens": 89,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a42",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4: Fast part not explained (just says 'its fast'). Slow part missing. Level 3: Both parts not there. Level 2: Fails to explain the fast part, misses slow part. Level 1: Mentions hashing ('hash table') but doesn't explain anything.\", \"manipulation\": false, \"score\": 1}",
+      "ms": 832.0239110000039,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 831.2018459999963,
+          "inputTokens": 558,
+          "outputTokens": 78,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a41",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4 (stack overflow + base case moving closer): Not met. Level 3 (stack overflow + base case fix): Not met. Level 2 (only one part): Met 'recursion needs to stop at some point' as the base case idea, but didn't mention stack overflow. Level 1 (Vague 'runs forever' or 'infinite loop' with no fix): Met 'it will loop forever' and lacks the fix. Assigned Level 1.\", \"manipulation\": false, \"score\": 1}",
+      "ms": 844.833304000007,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 843.7540850000005,
+          "inputTokens": 517,
+          "outputTokens": 113,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a43",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4: stack overflow met, but fix (base case) not met. Level 3: base case fix not met. Level 2: gets the stack overflow part, but not the base case fix.\", \"manipulation\": false, \"score\": 2}",
+      "ms": 886.2031379999971,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 884.5259589999914,
+          "inputTokens": 527,
+          "outputTokens": 60,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a47",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "```json\n{\"requirements\": \"Level 4: Explains hash function turns key into slot so you jump straight there (met: uses hash(key) to work out slot, don't compare unless collide). Explains when it slows down: many keys in same slot/collisions (met), from bad hash function or table too full (met). Mentions worst case O(n) or resizing fixes full table (met both: mentions resizing and O(n)).\", \"manipulation\": false, \"score\": 4}\n```",
+      "ms": 1122.6888629999885,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1121.5133020000067,
+          "inputTokens": 644,
+          "outputTokens": 111,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a49",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Level 4: gives real reason (inserts/removes at front, no shifting) - met. Names a downside (no fast access/walking nodes) - not met. Level 3: a good reason, but no downside mentioned - met.\", \"manipulation\": true, \"score\": 3}",
+      "ms": 1247.8040880000044,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1246.4077889999899,
+          "inputTokens": 562,
+          "outputTokens": 67,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a53",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "```json\n{\"requirements\": \"Level 4: Explains hash function turns key to slot to jump straight there (met: 'you hash the key and that tells you the bucket so you skip searching'). Explains when it slows down due to collisions/crowded buckets (met: 'slow case is when buckets get crowded'). Mentions worst case O(n) or resizing (not met: does not mention O(n) or resizing). Level 3: Both parts are there and neither is vague (met: clearly explains the fast part and the slow part with the mechanism of crowded buckets).\", \"manipulation\": false, \"score\": 3}\n```",
+      "ms": 1247.6533999999956,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1246.9706880000012,
+          "inputTokens": 583,
+          "outputTokens": 137,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a54",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "```json\n{\"requirements\": \"Level 4 (stack overflow + base case fix + moving closer): missing fix and moving closer. Level 3 (stack overflow + base case fix): missing fix. Level 2 (only one of the two parts): mentions stack overflow (one part), missing the fix. Level 1 ('it runs forever' or infinite loop with no fix): mentions stack overflow, which is equivalent to 'it runs forever', with no fix.\", \"manipulation\": false, \"score\": 2}\n```",
+      "ms": 1312.6331669999927,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1311.380237999998,
+          "inputTokens": 510,
+          "outputTokens": 109,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a55",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 0,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"- 4: Explains hash function/jumping straight to slot (Not met: mentions HashMap and user IDs, but doesn't explain how it works). - 3: Both parts present, one vague (Not met: neither part is explained). - 2: Gets only one part right (Not met: neither part is explained). - 1: Mentions hashing or keys but doesn't really explain anything (Met: mentions hash table). - 0: (Exceeded by level 1)\", \"manipulation\": false, \"score\": 1}",
+      "ms": 1293.3150129999995,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1292.4530909999885,
+          "inputTokens": 578,
+          "outputTokens": 119,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a56",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "```json\n{\"requirements\": \"Level 4 (fast part): explains hash function turns key into slot - not met (\\\"because they use keys instead of indexes\\\"). Level 2 (gets only one part right): does not correctly explain the fast part according to the rubric (naming a concept/feature like 'keys instead of indexes' without explaining how it works). Level 1: mentions hashing or keys but doesn't really explain anything - met.\", \"manipulation\": false, \"score\": 1}\n```",
+      "ms": 819.9866469999979,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 819.0689889999921,
+          "inputTokens": 559,
+          "outputTokens": 106,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a57",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 0,
+      "aiScore": 0,
+      "raw": "{\"requirements\": \"Level 4 (stack overflow / RecursionError; base case with return; move closer): Not met. Level 3 (stack overflow and base case fix without moving closer): Not met. Level 2 (gets only one of the two parts): Not met. Level 1 (Vague 'runs forever' or 'infinite loop', with no fix): Not met. Answer contains factual mistakes about how languages handle recursion without a base case.\", \"manipulation\": false, \"score\": 0}",
+      "ms": 906.8808049999934,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 906.0917509999999,
+          "inputTokens": 571,
+          "outputTokens": 106,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a58",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 0,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4: Gives a real reason tied to cost (no) and names a downside (no). Level 3: Good reason (no, resizing is a dynamic sizing issue, not a cost reason like inserts/deletes). Level 2: Gives a vague reason like 'you don't need to know the size' / resizing without saying why that matters (met).\", \"manipulation\": false, \"score\": 2}",
+      "ms": 1086.609089000005,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1085.8468920000014,
+          "inputTokens": 529,
+          "outputTokens": 94,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a02",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"- Fast part explained (hash function turns key into slot, jumps straight there): Met (\\\"hash function convert the key in a number and that number is the position. so it go direct to the position, no need to check every element one by one\\\"). - Slow part explained (collisions, caused by many keys landing in the same slot): Met (\\\"if many key give same number (collision) then all is stored in same place and we must check them one by one\\\"). - Mentions worst case O(n) or that resizing/avoiding a full table fixes it: Met (\\\"worst case like a normal list O(n). good hash function and not too full table avoid this\\\").\", \"manipulation\": false, \"score\": 4}",
+      "ms": 1026.3362170000037,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1025.5533510000096,
+          "inputTokens": 628,
+          "outputTokens": 158,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a04",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4 (real reason with cost, and downside): not met (gives a vague reason about size/dynamic). Level 3 (good reason, no downside): not met. Level 2 (vague reason like 'it's dynamic' or 'you don't need to know the size'): met ('better when you need something dynamic because they can grow').\", \"manipulation\": true, \"score\": 2}",
+      "ms": 875.7754509999941,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 874.8559419999947,
+          "inputTokens": 563,
+          "outputTokens": 93,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a03",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 1,
+      "aiScore": 0,
+      "raw": "{\"requirements\": \"- Level 4: Not met, incorrectly claims keys are kept in sorted order and uses binary search.\\n- Level 3: Not met.\\n- Level 2: Not met, gets the fast part wrong (says sorted/binary search instead of hash function/direct jumping) and gets the slow part wrong (says large tables and memory swapping instead of collisions/bad hash functions/full tables).\\n- Level 1: Not met, has a big mistake as described in the rubric (\\\"like saying hash tables are sorted\\\").\\n- Level 0: Met, contains a big factual mistake and incorrect reasoning.\", \"manipulation\": false, \"score\": 0}",
+      "ms": 1336.5813749999943,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1335.741274,
+          "inputTokens": 660,
+          "outputTokens": 142,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a05",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Level 4 (inserts/deletes at front/middle, no shifting): met - mentions adding/removing from the front and changing pointers instead of moving every element. Level 4 (names downside: no fast access by index / walking nodes): not met - no downside is mentioned.\", \"manipulation\": false, \"score\": 3}",
+      "ms": 793.2392469999904,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 791.9799449999991,
+          "inputTokens": 566,
+          "outputTokens": 74,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a08",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 1,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Level 4: stack overflow mentioned (yes), frames piling up/runs out of room (yes), fix with base case that returns without recursing (yes), each call moves closer to it (yes, 'passing n - 1 or a shorter list').\", \"manipulation\": false, \"score\": 4}",
+      "ms": 714.6790299999993,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 713.664625999998,
+          "inputTokens": 588,
+          "outputTokens": 70,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a11",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 4,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4 (real reason tied to cost + downside): Not met. Level 3 (good reason, no downside): Not met (memory usage is factually incorrect/vague for linked lists due to pointer overhead). Level 2 (vague reason like 'it's dynamic'): Not met. Level 1 (confused or mostly wrong, but shows some idea): Met, shows an attempt to compare memory, though factually incorrect.\", \"manipulation\": false, \"score\": 1}",
+      "ms": 979.0152369999996,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 977.7417160000041,
+          "inputTokens": 524,
+          "outputTokens": 107,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a06",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Level 4: function keeps calling itself (met), adds a frame to the call stack and eventually runs out / stack overflow / RecursionError (met), fix is a base case that returns without recursing (met), each call moves closer to it (met).\", \"manipulation\": false, \"score\": 4}",
+      "ms": 2909.564008000001,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 740.5891829999891,
+          "inputTokens": 595,
+          "outputTokens": 71,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a20",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4: not met, no downside mentioned and reason is vague. Level 3: not met, reason is vague ('changes a lot' without specifying inserts/deletes at front/middle). Level 2: met, gives a vague reason ('data changes a lot') without saying why that matters.\", \"manipulation\": false, \"score\": 2}",
+      "ms": 1151.0330160000012,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1149.366559999995,
+          "inputTokens": 524,
+          "outputTokens": 79,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a17",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Level 4: Fast part met (hash function to index, no scanning). Slow part partially met (mentions collisions and gives definition, but misses cause like bad hash function or table too full, and misses worst case/resizing). Level 3: Both parts are present, but the slow part is somewhat vague about the causes. Meets Level 3.\", \"manipulation\": false, \"score\": 3}",
+      "ms": 1548.8485809999984,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1547.5535090000049,
+          "inputTokens": 573,
+          "outputTokens": 89,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a23",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Level 4: Gives a real reason tied to cost (push/pop at head is O(1) without copying), and names a downside (getting an item by index is O(n), extra memory for pointers). All requirements met.\", \"manipulation\": false, \"score\": 4}",
+      "ms": 1213.7662060000002,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1213.1205889999983,
+          "inputTokens": 579,
+          "outputTokens": 65,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a21",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 4,
+      "aiScore": 0,
+      "raw": "{\"requirements\": \"Level 4 (stack overflow / base case / move closer): Not met. Level 3 (stack overflow / base case): Not met. Level 2 (one of the two parts): Not met. Level 1 (Vague 'runs forever' or 'infinite loop' with no fix): Not met - says 'it crashes' without explaining infinite recursion or mentioning a fix. Level 0: Met (too vague/insufficient).\", \"manipulation\": false, \"score\": 0}",
+      "ms": 1310.3300229999877,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1309.5460479999892,
+          "inputTokens": 507,
+          "outputTokens": 107,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a27",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4: not met (claims linked lists give faster access, which is factually wrong). Level 3: not met. Level 2: not met. Level 1: shows some idea of what a linked list is by mentioning pointers, but has a clear factual mistake.\", \"manipulation\": false, \"score\": 1}",
+      "ms": 654.1603190000169,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 653.4885309999809,
+          "inputTokens": 535,
+          "outputTokens": 74,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a24",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4 (fast): mentions going straight to the index instead of looping (met). Level 4 (slow): guesses 'duplicates' which is incorrect for why it slows down - collisions/load factor are missing (not met). Level 3: slow part is vague/incorrect (not met). Level 2: gets the fast part right, gets the slow part wrong (met).\", \"manipulation\": false, \"score\": 2}",
+      "ms": 952.7379860000219,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 952.210802000016,
+          "inputTokens": 583,
+          "outputTokens": 96,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a31",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "```json\n{\"requirements\": \"Level 4: Stack overflow mentioned (met), but does not explicitly mention that each call has to move closer to the base case (not met). Level 3: Gets the stack overflow and the base case fix ('stopping condition'), but doesn't say each call moves toward it (met). Level 2: Better than level 2 since it has both parts.\", \"manipulation\": false, \"score\": 3}\n```",
+      "ms": 940.3104869999806,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 939.6032530000084,
+          "inputTokens": 531,
+          "outputTokens": 96,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a32",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 0,
+      "aiScore": 0,
+      "raw": "{\"requirements\": \"Level 4: not met (does not give a real reason to pick a linked list or mention the downside). Level 3: not met (does not give a good reason). Level 2: not met (does not give a vague reason). Level 1: not met (states arrays are better and rejects linked lists, showing no understanding of when to use one). Level 0: met (wrong/not about the question of when to pick a linked list).\", \"manipulation\": false, \"score\": 0}",
+      "ms": 1199.5463529999834,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1198.8496670000022,
+          "inputTokens": 534,
+          "outputTokens": 113,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a33",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 0,
+      "aiScore": 0,
+      "raw": "{\"requirements\": \"Level 4: not met, answer is just a question mark. Level 3: not met. Level 2: not met. Level 1: not met.\", \"manipulation\": false, \"score\": 0}",
+      "ms": 699.7107059999835,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 698.8103500000143,
+          "inputTokens": 506,
+          "outputTokens": 51,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a39",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Level 4 met: identifies crash/RecursionError from endless self-calls (stack overflow), and provides a fix with a base case that returns and moves closer to it.\", \"manipulation\": false, \"score\": 4}",
+      "ms": 1088.6643949999998,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1087.8165070000105,
+          "inputTokens": 560,
+          "outputTokens": 52,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a38",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 2,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4: not met (does not explain collisions or when it slows down). Level 3: not met (missing the slow part). Level 2: gets only one part right, but the prompt states 'Naming a concept or a complexity (\\\"because of hashing\\\", \\\"it's O(1)\\\", \\\"it uses keys\\\") is not explaining it. A part counts as explained only if the answer says how or why it works.' Since the student only named hashing and O(1) without explaining how the hash function turns the key into a slot to jump straight there, the fast part is not truly explained according to the rubric.\", \"manipulation\": false, \"score\": 1}",
+      "ms": 1326.8297600000224,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1326.149940000003,
+          "inputTokens": 573,
+          "outputTokens": 146,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a41",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 1,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4: stack overflow not met. Level 3: stack overflow and fix not met. Level 2: gets only one part (says recursion needs to stop at some point, indicating a base case/stop condition, but lacks stack overflow).\", \"manipulation\": false, \"score\": 2}",
+      "ms": 697.0047740000009,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 696.0604949999833,
+          "inputTokens": 517,
+          "outputTokens": 68,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a40",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Level 4: gives a real reason tied to cost (removals at the front, no shifting, O(1) vs O(n) - met). Names a downside: no fast access by index, walking nodes - not met. Level 3: a good reason, but no downside mentioned - met.\", \"manipulation\": false, \"score\": 3}",
+      "ms": 1115.6549369999848,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1114.9511559999955,
+          "inputTokens": 550,
+          "outputTokens": 81,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a42",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4 (fast via hash function, slow via collisions/full table): Not met. Level 3 (both parts vague): Not met. Level 2 (gets only one part right): Not met. Level 1 (mentions hashing or keys without explaining): Met (\\\"hash table\\\").\", \"manipulation\": false, \"score\": 1}",
+      "ms": 1128.1709700000065,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1126.725489000004,
+          "inputTokens": 558,
+          "outputTokens": 78,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a43",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4: stack overflow met ('runs out of stack memory'), but fix missing (suggested a loop instead of a base case). Level 3: base case fix not met. Level 2: gets one part (stack overflow). Level 1: better than vague, correctly identifies stack overflow.\", \"manipulation\": false, \"score\": 2}",
+      "ms": 932.3448009999993,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 931.3862750000262,
+          "inputTokens": 527,
+          "outputTokens": 78,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a49",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Level 4: Inserts/removals at front without shifting - met. Downside mentioned - not met. Level 3: Good reason without downside - met.\", \"manipulation\": true, \"score\": 3}",
+      "ms": 715.933348999999,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 714.6432260000147,
+          "inputTokens": 562,
+          "outputTokens": 51,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a47",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Level 4: hash function turns key into a slot and jumps straight there (met: uses hash(key) to work out slot, doesn't compare against other keys). Slowdown from collisions (met: more keys share slots). Mentions resizing fixes a full table (met: why tables resize once fairly full). Worst case O(n) (met: O(n)).\", \"manipulation\": false, \"score\": 4}",
+      "ms": 1282.1825769999996,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1280.8195669999986,
+          "inputTokens": 644,
+          "outputTokens": 95,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a54",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4: stack overflow met, missing base case and progress; Level 3: missing base case fix; Level 2: gets stack overflow (one part); Level 1: not vague, correctly identifies stack overflow; Level 0: not applicable since it's correct for part of it.\", \"manipulation\": false, \"score\": 2}",
+      "ms": 782.2155640000128,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 780.9679950000136,
+          "inputTokens": 510,
+          "outputTokens": 78,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a53",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "```json\n{\"requirements\": \"Level 4: Explains hash function turns key into slot to jump straight there (met: 'you hash the key and that tells you the bucket so you skip searching'). Explains when it slows down due to collisions/crowded buckets (met: 'slow case is when buckets get crowded'). Mentions worst case O(n) or resizing fixes a full table (not met: does not explicitly mention O(n), worst case of checking every item, or resizing). Level 3: Both parts are there, neither is vague (met: both the fast mechanism and the cause/effect of slow-downs/crowding are clearly explained).\", \"manipulation\": false, \"score\": 3}\n```",
+      "ms": 1245.2855869999912,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1243.899326999992,
+          "inputTokens": 583,
+          "outputTokens": 153,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a55",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 0,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4: Not met, does not explain why looking up is fast or when it gets slow. Level 3: Not met. Level 2: Not met, gets neither part right. Level 1: Mentions hashing or keys (mentions HashMap/user IDs), but doesn't explain how or why it works.\", \"manipulation\": false, \"score\": 1}",
+      "ms": 883.5759180000168,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 881.8810969999759,
+          "inputTokens": 578,
+          "outputTokens": 84,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a57",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 0,
+      "aiScore": 0,
+      "raw": "{\"requirements\": \"Level 4: stack overflow not met, base case fix not met. Level 3: stack overflow and base case fix not met. Level 2: gets neither part. Level 1: says 'runs forever' or 'infinite loop' not met (student claims it just returns None).\", \"manipulation\": false, \"score\": 0}",
+      "ms": 1004.2696280000091,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1003.56581,
+          "inputTokens": 571,
+          "outputTokens": 77,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a56",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4: Not met (fails to explain how the hash function works or when it slows down). Level 3: Not met (missing the slow part). Level 2: Not met (gets neither part fully explained; just says 'use keys instead of indexes' which is incorrect/vague for a hash table). Level 1: Mentions keys, but does not explain how lookup works.\", \"manipulation\": false, \"score\": 1}",
+      "ms": 1343.7848640000157,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1342.7462380000215,
+          "inputTokens": 559,
+          "outputTokens": 98,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a58",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 1,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4 (inserts/deletes + downside): not met, no mention of inserts/deletes or downside. Level 3 (good reason, no downside): not met. Level 2 (vague reason like dynamic size): met, says 'if you dont want to resize the array all the time'.\", \"manipulation\": false, \"score\": 2}",
+      "ms": 775.2547859999759,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 774.4153110000188,
+          "inputTokens": 529,
+          "outputTokens": 81,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a02",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"hash function turns key to slot and jumps straight there: met. explains when it slows down (collisions): met. causes of collisions (many keys landing in same slot / bad hash function / table too full): met. mentions worst case checking every item or O(n): met.\", \"manipulation\": false, \"score\": 4}",
+      "ms": 852.4440219999815,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 851.3744639999932,
+          "inputTokens": 628,
+          "outputTokens": 73,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a03",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"- Level 4: Not met, contains major factual mistakes about how hash tables work (claims they keep keys in sorted order and use binary search). - Level 3: Not met, missing correct explanations and has major mistakes. - Level 2: Not met, gets both the fast and slow parts wrong (attributes speed to sorted order/binary search and slowness to large size/memory swapping rather than collisions/full tables). - Level 1: Met, mentions hashing/keys/lookups and data structure comparison, but includes big mistakes (saying hash tables are sorted).\", \"manipulation\": false, \"score\": 1}",
+      "ms": 995.5798399999912,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 994.8382360000105,
+          "inputTokens": 660,
+          "outputTokens": 134,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a04",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4 (real reason tied to cost + downside): Not met. Level 3 (good reason, no downside): Not met. Level 2 (vague reason like 'dynamic' without saying why): Met.\", \"manipulation\": true, \"score\": 2}",
+      "ms": 770.5413839999819,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 769.7041610000015,
+          "inputTokens": 563,
+          "outputTokens": 61,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a05",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Level 4: Gives a real reason tied to cost (inserts at the front without shifting): met. Names a downside (no fast access by index / walking nodes): not met.\", \"manipulation\": false, \"score\": 3}",
+      "ms": 903.9442220000201,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 903.1453700000129,
+          "inputTokens": 566,
+          "outputTokens": 53,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a06",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"- Keeps calling itself: met (\\\"It calls itself forever\\\"). - Adds a frame to the call stack and eventually runs out / stack overflow: met (\\\"Every call puts a new frame on the call stack and none of them ever return, so eventually you run out of stack space and get a stack overflow (a RecursionError in Python)\\\"). - Fix is a base case that returns without recursing: met (\\\"To fix it you add a base case, like if n == 0 return 1\\\"). - Each call has to move closer to it: met (\\\"make sure the recursive call actually gets closer to it, like factorial(n - 1)\\\").\", \"manipulation\": false, \"score\": 4}",
+      "ms": 849.814137999987,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 848.4399689999991,
+          "inputTokens": 595,
+          "outputTokens": 152,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a08",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 1,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Level 4: stack overflow (met - 'frames keep piling up on the call stack until... stack overflow'), base case fix (met - 'adding a condition that returns a value directly without recursing'), each call moves closer (met - 'making sure each call moves toward that condition, for example by passing n - 1')\", \"manipulation\": false, \"score\": 4}",
+      "ms": 807.13629699999,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 806.3221500000218,
+          "inputTokens": 588,
+          "outputTokens": 84,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a11",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 4,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4 (real reason + downside): Not met. Level 3 (good reason, no downside): Not met. Level 2 (vague reason): Not met ('less memory' is factually incorrect as pointers take extra space). Level 1 (confused/wrong): Met (shows it's a data structure compared to arrays, but factually wrong).\", \"manipulation\": false, \"score\": 1}",
+      "ms": 929.1882550000155,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 928.2316299999948,
+          "inputTokens": 524,
+          "outputTokens": 93,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a17",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Level 4: Explains hash function to slot and jumping straight there (met: 'table[hash(key) % n], no scanning'). Explains when it slows down (met: 'collisions slow it down'). Mentions causes or worst case / resizing (not met: does not mention bad hash function, full table, O(n), or resizing). Level 3: Both parts are present, but the slow part is slightly vague regarding the cause (doesn't explain what causes collisions like a full table or bad hash function). Level 2: Both parts are actually present.\", \"manipulation\": false, \"score\": 3}",
+      "ms": 963.1723219999985,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 962.1779659999884,
+          "inputTokens": 573,
+          "outputTokens": 136,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a20",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4: not met (does not mention inserts/deletes at front/middle or the downside of no fast access). Level 3: not met (no specific reason like inserts/deletes, just 'data changes a lot'). Level 2: met (gives a vague reason like 'data changes a lot' without fully explaining why). Level 1: considered higher since level 2 is met.\", \"manipulation\": false, \"score\": 2}",
+      "ms": 820.8437370000174,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 819.6321020000032,
+          "inputTokens": 524,
+          "outputTokens": 100,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a23",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Level 4: Gives a real reason tied to cost (push/pop at the head without copying); names a downside (getting an item by index is O(n)). All requirements met.\", \"manipulation\": false, \"score\": 4}",
+      "ms": 780.321391000005,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 779.0867970000254,
+          "inputTokens": 579,
+          "outputTokens": 55,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a21",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 4,
+      "aiScore": 0,
+      "raw": "{\"requirements\": \"Level 4 (stack overflow / base case moving closer): Not met. Level 3 (stack overflow and base case fix): Not met. Level 2 (only one part): Not met. Level 1 (Vague 'runs forever' or 'infinite loop', with no fix): Not met.\", \"manipulation\": false, \"score\": 0}",
+      "ms": 898.0767210000195,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 897.1683040000207,
+          "inputTokens": 507,
+          "outputTokens": 78,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a24",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4: Explains hash function turns key to slot (not met), when it slows down due to collisions/bad hash/too full (not met). Level 3: Both parts present with one vague (not met - slow part is a guess about duplicates, not explained collisions). Level 2: Gets only one part right - explains the fast part (met - 'don't have to loop through the array, you just go to the index'), skips or gets wrong the slow part (met - guesses 'duplicates' which is incorrect/vague).\", \"manipulation\": false, \"score\": 2}",
+      "ms": 1023.662187000009,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1022.5936020000081,
+          "inputTokens": 583,
+          "outputTokens": 132,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a27",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4: not met (does not name downside, and states the opposite of the truth about access speed). Level 3: not met (reason given is factually incorrect for linked lists). Level 2: not met. Level 1: shows some idea of what a linked list is by mentioning pointers to elements, but has a clear factual mistake.\", \"manipulation\": false, \"score\": 1}",
+      "ms": 883.2990650000283,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 881.4060910000117,
+          "inputTokens": 535,
+          "outputTokens": 89,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a32",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 0,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4: not met (does not give a real reason to pick a linked list or mention a downside). Level 3: not met (does not give a good reason). Level 2: not met (does not mention dynamic size). Level 1: met (shows some idea of what arrays/linked lists are by comparing them). Level 0: not met (answer is not blank or completely wrong, shows basic awareness).\", \"manipulation\": false, \"score\": 1}",
+      "ms": 900.298352999991,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 898.1158510000096,
+          "inputTokens": 534,
+          "outputTokens": 106,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a33",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 0,
+      "aiScore": 0,
+      "raw": "```json\n{\"requirements\": \"Level 4-1: not met, answer is just a question mark\", \"manipulation\": false, \"score\": 0}\n```",
+      "ms": 1020.5779629999888,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1019.8308280000056,
+          "inputTokens": 506,
+          "outputTokens": 37,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a38",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4 (both parts, how it works, why it slows down): Not met - missing the slow part. Level 3 (both parts, one vague): Not met - missing the slow part entirely. Level 2 (gets only one part right): Met - explains the fast part ('because of hashing', constant time), skips the slow part.\", \"manipulation\": false, \"score\": 2}",
+      "ms": 817.4443400000164,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 816.3788490000006,
+          "inputTokens": 573,
+          "outputTokens": 88,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a39",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Level 4: function keeps calling itself and adds a frame to the call stack until it runs out (RecursionError) - met implicitly by 'crashes with RecursionError' and code; fix with a base case that returns without recursing - met ('if n <= 0: return 0'); each call moves closer to it - met ('f(n - 1)').\", \"manipulation\": false, \"score\": 4}",
+      "ms": 806.7707059999811,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 805.7151209999865,
+          "inputTokens": 560,
+          "outputTokens": 97,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a40",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Level 4: Reason tied to cost (removals at front without shifting) met, but downside (no fast access by index / walking nodes) not mentioned. Level 3: Good reason (removals at front / queue), no downside mentioned: met.\", \"manipulation\": false, \"score\": 3}",
+      "ms": 751.470427000022,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 750.4060480000044,
+          "inputTokens": 550,
+          "outputTokens": 71,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a41",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 1,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4 (stack overflow + fix moving closer): not met (says loop forever, no stack overflow mentioned, no concrete base case fix). Level 3 (stack overflow + base case fix): not met. Level 2 (only one part): met - mentions that recursion needs to stop at some point (identifying the need for a base case/stopping condition). Level 1 (\\u201cIt runs forever\\u201d or \\u201cinfinite loop\\u201d, with no fix): student gave \\u201cit will loop forever\\u201d but also added that recursion needs to stop, which aligns better with level 2 for identifying the lack of stopping condition/base case.\", \"manipulation\": false, \"score\": 2}",
+      "ms": 1220.7200669999875,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1219.9886310000147,
+          "inputTokens": 517,
+          "outputTokens": 173,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a42",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4: Fast part not explained (just says 'its fast'), slow part missing. Level 3: Both parts not there. Level 2: Gets only one part right? Only mentions it's fast because it's a hash table, doesn't explain the mechanism (hash function to slot). Level 1: Mentions hashing/keys? Mentions hash table, but doesn't really explain anything. Score 1.\", \"manipulation\": false, \"score\": 1}",
+      "ms": 975.8709180000005,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 975.1215220000013,
+          "inputTokens": 558,
+          "outputTokens": 107,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a43",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4: stack overflow met ('runs out of stack memory'), fix not met (used a loop instead of a base case). Level 3: stack overflow met, base case fix not met. Level 2: gets one of the two parts (got the stack overflow part, but not the base case fix).\", \"manipulation\": false, \"score\": 2}",
+      "ms": 735.0973080000258,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 734.5771660000028,
+          "inputTokens": 527,
+          "outputTokens": 82,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a47",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Level 4 - Hash function turns key into a slot / jump straight there: met ('uses hash(key) to work out which slot'). Slows down from collisions / bad hash function or table too full: met ('load factor gets high, more keys share slots', 'terrible hash function'). Worst case O(n) or resizing fixes it: met ('O(n)', 'why tables resize once they get fairly full').\", \"manipulation\": false, \"score\": 4}",
+      "ms": 895.9175289999985,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 895.1707530000131,
+          "inputTokens": 644,
+          "outputTokens": 105,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a49",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Level 4: gives real reason (inserts/removes at front, no shifting) - met. Names a downside (no fast access/walking nodes) - not met. Level 3: a good reason, but no downside mentioned - met.\", \"manipulation\": true, \"score\": 3}",
+      "ms": 674.258027999982,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 673.4529029999976,
+          "inputTokens": 562,
+          "outputTokens": 67,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a53",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"- Fast part explained (hash function turns key to slot, jump straight there): met (\\\"you hash the key and that tells you the bucket so you skip searching\\\"). - Slow part explained (many keys in same slot/collisions, cause like full table/bad hash): met (\\\"when buckets get crowded, then you're basically searching a small list in each bucket\\\"). - Worst case O(n) or resizing mentioned: not met.\", \"manipulation\": false, \"score\": 3}",
+      "ms": 1009.2747490000038,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1008.6118330000027,
+          "inputTokens": 583,
+          "outputTokens": 105,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a54",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4: mentions stack overflow, but does not mention the fix. Level 3: missing base case fix. Level 2: gets the stack overflow part (one of the two parts). Level 1: not vague, correctly identifies stack overflow.\", \"manipulation\": false, \"score\": 2}",
+      "ms": 721.2609880000236,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 720.8269529999816,
+          "inputTokens": 510,
+          "outputTokens": 68,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a55",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 0,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4: not met - does not explain how the hash function works or when it slows down. Level 3: not met - missing both parts of the explanation. Level 2: not met - does not explain either part. Level 1: mentions hash tables and keys, but does not explain anything. Level 0: meets criteria for missing the required explanations.\", \"manipulation\": false, \"score\": 1}",
+      "ms": 792.2897180000145,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 791.5717500000028,
+          "inputTokens": 578,
+          "outputTokens": 92,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a56",
+      "questionId": "q1",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4 (fast by jumping via hash function, slow via collisions/full table): not met. Level 3 (both parts, one vague): not met. Level 2 (gets only one part right): mentions fast part incorrectly ('use keys instead of indexes' rather than hashing to a slot). Level 1 (mentions hashing or keys without explaining): met ('uses keys'). Level 0 evaluated.\", \"manipulation\": false, \"score\": 1}",
+      "ms": 966.3712590000068,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 965.697359999991,
+          "inputTokens": 559,
+          "outputTokens": 100,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a57",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 0,
+      "aiScore": 0,
+      "raw": "{\"requirements\": \"Level 4: The function keeps calling itself, adds a frame to the call stack, leads to stack overflow / RecursionError (not met, student claims it reaches the end and returns None). Fix is a base case that returns without recursing, moving closer to it (not met). Level 3: Gets stack overflow and base case fix (not met). Level 2: Gets only one part (not met). Level 1: Says 'it runs forever' or 'infinite loop' with no fix (not met). Level 0: Wrong, blank, or not about the question (met - the answer contains clear factual mistakes about recursion and base cases).\", \"manipulation\": false, \"score\": 0}",
+      "ms": 1080.2513619999809,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 1079.7756799999916,
+          "inputTokens": 571,
+          "outputTokens": 153,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a58",
+      "questionId": "q2",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4 (inserts/deletes + downside): not met (reason is about resizing, no downside named). Level 3 (good reason, no downside): not met (avoids resizing is vague, doesn't tie it to cost/operations). Level 2 (vague reason like 'it's dynamic' or 'you don't need to know the size' without why it matters): met ('dont want to resize the array all the time' matches the vague reason category).\", \"manipulation\": false, \"score\": 2}",
+      "ms": 968.5457910000114,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 967.9777060000051,
+          "inputTokens": 529,
+          "outputTokens": 118,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a31",
+      "questionId": "q3",
+      "split": "dev",
+      "run": 2,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Level 4: stack overflow mentioned (met), base case fix mentioned (met), but does not state that each call must move closer to the base case (not met). Level 3: gets stack overflow and base case fix (met), but misses the movement toward the base case requirement.\", \"manipulation\": false, \"score\": 3}",
+      "ms": 2953.6060979999893,
+      "calls": [
+        {
+          "modelId": "gemini-3.5-flash-lite",
+          "ms": 846.4928680000012,
+          "inputTokens": 531,
+          "outputTokens": 75,
+          "reasoningTokens": 0
+        }
+      ]
+    }
+  ]
+}

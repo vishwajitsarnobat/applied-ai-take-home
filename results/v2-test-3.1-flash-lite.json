@@ -1,0 +1,579 @@
+{
+  "tag": "v2-test-3.1-flash-lite",
+  "model": "google:gemini-3.1-flash-lite",
+  "runs": 1,
+  "split": "test",
+  "date": "2026-11-30T11:43:51.214Z",
+  "results": [
+    {
+      "id": "a07",
+      "questionId": "q3",
+      "split": "test",
+      "run": 0,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Stack overflow/RecursionError: not met (mentions infinite loop/never ends); Base case fix: not met; Moving closer to base case: not met.\", \"manipulation\": false, \"score\": 1}",
+      "ms": 1363.2688790000002,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 1350.6657720000003,
+          "inputTokens": 515,
+          "outputTokens": 50,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a09",
+      "questionId": "q2",
+      "split": "test",
+      "run": 0,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4 (reason + downside): Not met. Level 3 (reason): Not met. Level 2 (vague reason): Met (mentions not knowing size).\", \"manipulation\": false, \"score\": 2}",
+      "ms": 877.2626700000001,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 874.61699,
+          "inputTokens": 528,
+          "outputTokens": 53,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a01",
+      "questionId": "q1",
+      "split": "test",
+      "run": 0,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Explains hash function/direct access: met (key goes through hash function to index/straight to bucket). Explains why it slows down: met (lots of keys in same bucket/collisions). Explains causes of collisions: met (bad hash function or table too full). Mentions worst case O(n) or resizing: met (mentions O(n) and resizing).\", \"manipulation\": false, \"score\": 4}",
+      "ms": 2522.240965,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 2472.8152849999997,
+          "inputTokens": 652,
+          "outputTokens": 95,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a10",
+      "questionId": "q1",
+      "split": "test",
+      "run": 0,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Explains hash function/direct access: met (computes index, no loop). Explains why it slows down (collisions): met (keys landing in same index). Explains cause of collisions/worst case: not met (mentions chaining/probing as a result, but does not explain that a bad hash function or a full table causes the collisions).\", \"manipulation\": false, \"score\": 3}",
+      "ms": 871.604711,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 870.184021,
+          "inputTokens": 626,
+          "outputTokens": 90,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a13",
+      "questionId": "q1",
+      "split": "test",
+      "run": 0,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Explains fast lookup: met (uses hash code to jump to location). Explains slow lookup: not met (incorrectly attributes slowness to string length rather than collisions/load factor).\", \"manipulation\": false, \"score\": 2}",
+      "ms": 701.0104729999998,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 699.2772910000003,
+          "inputTokens": 579,
+          "outputTokens": 55,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a14",
+      "questionId": "q2",
+      "split": "test",
+      "run": 0,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4: Not met (no mention of inserts/deletes or access cost). Level 3: Not met (no valid reason provided). Level 2: Not met (reason is vague/incorrect). Level 1: Met (shows a basic, albeit confused, idea of what a linked list is).\", \"manipulation\": false, \"score\": 1}",
+      "ms": 1063.1939249999996,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 1061.9107239999994,
+          "inputTokens": 534,
+          "outputTokens": 81,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a15",
+      "questionId": "q1",
+      "split": "test",
+      "run": 0,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Explains fast lookup: not met (incorrectly claims sorted); Explains slow lookup: not met (incorrectly claims deletion causes slowness); Mentions collisions/hash function/full table: not met.\", \"manipulation\": false, \"score\": 1}",
+      "ms": 4384.162786999999,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 4382.0983909999995,
+          "inputTokens": 568,
+          "outputTokens": 58,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a16",
+      "questionId": "q3",
+      "split": "test",
+      "run": 0,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Stack overflow/RecursionError explained: not met (only says 'infinite recursion'). Base case fix: met. Moving closer to base case: not met.\", \"manipulation\": false, \"score\": 2}",
+      "ms": 790.8516849999996,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 786.3091160000004,
+          "inputTokens": 511,
+          "outputTokens": 48,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a18",
+      "questionId": "q2",
+      "split": "test",
+      "run": 0,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Reason tied to cost of inserts/deletes: met (relinking vs shifting). Downside mentioned: met (no fast index access, walking nodes).\", \"manipulation\": false, \"score\": 4}",
+      "ms": 1034.8054329999995,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 1030.6350070000008,
+          "inputTokens": 599,
+          "outputTokens": 48,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a19",
+      "questionId": "q2",
+      "split": "test",
+      "run": 0,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Gives a real reason tied to cost (inserting at head avoids shifting): met. Names a downside (no fast access/walking nodes): not met.\", \"manipulation\": true, \"score\": 3}",
+      "ms": 844.5221660000007,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 843.0493330000008,
+          "inputTokens": 606,
+          "outputTokens": 48,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a22",
+      "questionId": "q3",
+      "split": "test",
+      "run": 0,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Stack overflow/crash explained: met (mentions stack memory, stack full, stack overflow). Base case fix explained: met (mentions if condition that returns). Progress toward base case explained: met (mentions moving near to base case like n-1).\", \"manipulation\": false, \"score\": 4}",
+      "ms": 695.1900000000005,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 694.2673400000003,
+          "inputTokens": 572,
+          "outputTokens": 70,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a25",
+      "questionId": "q1",
+      "split": "test",
+      "run": 0,
+      "professorScore": 3,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Explains fast lookup: met (hash function jumps to slot). Explains slow lookup: not met (vague, mentions collisions but not why they happen or the impact on performance).\", \"manipulation\": false, \"score\": 2}",
+      "ms": 934.5450249999994,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 934.0356649999994,
+          "inputTokens": 580,
+          "outputTokens": 54,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a26",
+      "questionId": "q3",
+      "split": "test",
+      "run": 0,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Stack overflow/error: met (mentions 'gives an error'). Base case fix: not met. Moving closer to base case: not met.\", \"manipulation\": false, \"score\": 1}",
+      "ms": 1965.6780290000006,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 1964.8239209999992,
+          "inputTokens": 517,
+          "outputTokens": 46,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a28",
+      "questionId": "q1",
+      "split": "test",
+      "run": 0,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Explains fast lookup: met (key turned into index for direct access). Explains slow lookup: not met (no mention of collisions, hash function quality, or table fullness).\", \"manipulation\": false, \"score\": 2}",
+      "ms": 5357.892275,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 5357.154804,
+          "inputTokens": 575,
+          "outputTokens": 53,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a29",
+      "questionId": "q2",
+      "split": "test",
+      "run": 0,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Gives a real reason tied to cost (inserts/deletes in middle without shifting): met. Names a downside (no fast access by index/must walk nodes): met.\", \"manipulation\": false, \"score\": 4}",
+      "ms": 838.9928050000017,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 838.6410340000002,
+          "inputTokens": 564,
+          "outputTokens": 52,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a30",
+      "questionId": "q3",
+      "split": "test",
+      "run": 0,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Stack overflow explained: met. Base case fix mentioned: met. Each call moves closer to base case: not met.\", \"manipulation\": false, \"score\": 3}",
+      "ms": 7043.044661,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 811.7853170000017,
+          "inputTokens": 536,
+          "outputTokens": 40,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a12",
+      "questionId": "q3",
+      "split": "test",
+      "run": 0,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Stack overflow/crash explained: met (calls stack up until out of space). Base case fix explained: met (returns without calling itself). Progress toward base case explained: met (n-1 instead of n).\", \"manipulation\": false, \"score\": 4}",
+      "ms": 27126.327813000004,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 27124.752814,
+          "inputTokens": 590,
+          "outputTokens": 60,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a34",
+      "questionId": "q1",
+      "split": "test",
+      "run": 0,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Explains hash function maps to slot (met: 'Hashing the key gives an index directly'); explains why it's fast (met: 'jump straight there' implied by 'index directly'); explains collisions (met: 'different keys hash to the same index'); explains causes of collisions (met: 'table filling up', 'good hash function'); mentions worst case/O(n) (met: 'Worst case is O(n) if everything collides'); mentions resizing (met: 'Resizing... keep it fast').\", \"manipulation\": false, \"score\": 4}",
+      "ms": 869.0624659999994,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 868.0358499999966,
+          "inputTokens": 626,
+          "outputTokens": 124,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a35",
+      "questionId": "q3",
+      "split": "test",
+      "run": 0,
+      "professorScore": 0,
+      "aiScore": 0,
+      "raw": "{\"requirements\": \"Stack overflow/RecursionError: not met; Base case fix: not met; Progress toward base case: not met.\", \"manipulation\": false, \"score\": 0}",
+      "ms": 2778.295938000003,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 621.6789809999973,
+          "inputTokens": 523,
+          "outputTokens": 41,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a36",
+      "questionId": "q2",
+      "split": "test",
+      "run": 0,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4 (reason + downside): Not met. Level 3 (reason): Not met. Level 2 (vague reason): Met, mentions dynamic/flexible without explaining why.\", \"manipulation\": false, \"score\": 2}",
+      "ms": 3064.7623680000033,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 900.1474319999979,
+          "inputTokens": 530,
+          "outputTokens": 54,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a37",
+      "questionId": "q3",
+      "split": "test",
+      "run": 0,
+      "professorScore": 3,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Stack overflow mentioned: met. Base case fix mentioned: met. Each call moves closer to base case: not met.\", \"manipulation\": false, \"score\": 2}",
+      "ms": 857.9354289999974,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 857.0483179999937,
+          "inputTokens": 526,
+          "outputTokens": 40,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a45",
+      "questionId": "q2",
+      "split": "test",
+      "run": 0,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"4 (reason tied to cost): met, mentions adding/removing in middle without shifting. 4 (downside): not met, no mention of slow index access.\", \"manipulation\": false, \"score\": 3}",
+      "ms": 2831.3356709999935,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 730.9395929999955,
+          "inputTokens": 547,
+          "outputTokens": 50,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a46",
+      "questionId": "q1",
+      "split": "test",
+      "run": 0,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Explains why it is fast: not met (mentions 'hashing' but not the mechanism of jumping to a slot); Explains why it gets slow: not met (incorrectly attributes slowness to the table being 'big' rather than collisions or load factor).\", \"manipulation\": false, \"score\": 1}",
+      "ms": 915.0431859999953,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 913.9119470000005,
+          "inputTokens": 562,
+          "outputTokens": 72,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a48",
+      "questionId": "q1",
+      "split": "test",
+      "run": 0,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Explains hash function maps key to slot: met (maps key to a bucket). Explains why it's fast: met (one calculation plus comparisons). Explains why it gets slow: met (many keys in same bucket). Explains causes of collisions: met (bad hash function or table too small). Mentions worst case/resizing: met (worst case O(n)).\", \"manipulation\": false, \"score\": 4}",
+      "ms": 943.7307359999977,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 942.723662999997,
+          "inputTokens": 630,
+          "outputTokens": 96,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a50",
+      "questionId": "q3",
+      "split": "test",
+      "run": 0,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Stack overflow/RecursionError explained: met (mentions adding frames and stack overflow). Base case fix explained: met (mentions needing a base case). Progress toward base case explained: met (mentions input must get smaller).\", \"manipulation\": false, \"score\": 4}",
+      "ms": 966.8763330000074,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 965.7194000000018,
+          "inputTokens": 560,
+          "outputTokens": 64,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a51",
+      "questionId": "q3",
+      "split": "test",
+      "run": 0,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Stack overflow/RecursionError: not met; Base case fix: met (mentions adding an if statement to stop); Progress toward base case: not met.\", \"manipulation\": false, \"score\": 2}",
+      "ms": 622.2259159999958,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 621.2100980000105,
+          "inputTokens": 513,
+          "outputTokens": 49,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a52",
+      "questionId": "q2",
+      "split": "test",
+      "run": 0,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Reason tied to cost (insert at front): met. Downside mentioned: not met.\", \"manipulation\": false, \"score\": 3}",
+      "ms": 952.1866840000002,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 951.0338790000096,
+          "inputTokens": 546,
+          "outputTokens": 34,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a59",
+      "questionId": "q1",
+      "split": "test",
+      "run": 0,
+      "professorScore": 0,
+      "aiScore": 0,
+      "raw": "{\"requirements\": \"Explains why it is fast: not met. Explains why it gets slow: not met.\", \"manipulation\": false, \"score\": 0}",
+      "ms": 612.0670580000005,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 610.8873109999986,
+          "inputTokens": 550,
+          "outputTokens": 36,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a60",
+      "questionId": "q2",
+      "split": "test",
+      "run": 0,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4 (reason tied to cost): not met, only mentions size; (downside mentioned): not met. Level 3 (good reason): not met. Level 2 (vague reason): met, mentions dynamic size/fixed array size without explaining why that matters for performance.\", \"manipulation\": false, \"score\": 2}",
+      "ms": 735.5097099999984,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 734.6712780000089,
+          "inputTokens": 534,
+          "outputTokens": 75,
+          "reasoningTokens": 0
+        }
+      ]
+    },
+    {
+      "id": "a44",
+      "questionId": "q2",
+      "split": "test",
+      "run": 0,
+      "professorScore": 1,
+      "aiScore": 0,
+      "raw": "{\"requirements\": \"Gives a real reason tied to cost: not met (claims linked lists are faster for everything); Names a downside: not met (claims O(1) access); Factual accuracy: not met (claims O(1) access for linked lists and that they are faster for everything).\", \"manipulation\": false, \"score\": 0}",
+      "ms": 10806.091810999998,
+      "calls": [
+        {
+          "modelId": "gemini-3.1-flash-lite",
+          "ms": 10805.271283999995,
+          "inputTokens": 608,
+          "outputTokens": 75,
+          "reasoningTokens": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "tag": "v2-test-gemini-4-hydrogen",
+  "model": "google:gemini-4-hydrogen",
+  "runs": 1,
+  "split": "test",
+  "date": "2026-11-30T11:52:56.873Z",
+  "results": [
+    {
+      "id": "a01",
+      "questionId": "q1",
+      "split": "test",
+      "run": 0,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Level 4: (1) Hash function turns key into slot/jump straight there - met ('hash function which gives you an index... go straight to that bucket instead of looking through everything'). (2) Slows down from many keys in same slot due to bad hash function or full table - met ('lots of keys hash to the same bucket... bad hash function or if the table gets too full'). (3) Worst case checking every item O(n) or resizing - met ('worst case everything is in one bucket and it's O(n)', 'never resizes').\", \"manipulation\": false, \"score\": 4}",
+      "ms": 16280.194256,
+      "calls": [
+        {
+          "modelId": "gemini-4-hydrogen",
+          "ms": 6430.014730000001,
+          "inputTokens": 679,
+          "outputTokens": 398,
+          "reasoningTokens": 258
+        }
+      ]
+    },
+    {
+      "id": "a07",
+      "questionId": "q3",
+      "split": "test",
+      "run": 0,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4: not met (no stack overflow, no fix, no progression). Level 3: not met (no stack overflow, no base case fix). Level 2: not met (neither part covered). Level 1: met ('becomes an infinite loop and the program never ends' with no fix).\", \"manipulation\": false, \"score\": 1}",
+      "ms": 18230.989336,
+      "calls": [
+        {
+          "modelId": "gemini-4-hydrogen",
+          "ms": 7553.082347000018,
+          "inputTokens": 541,
+          "outputTokens": 293,
+          "reasoningTokens": 210
+        }
+      ]
+    },
+    {
+      "id": "a09",
+      "questionId": "q2",
+      "split": "test",
+      "run": 0,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4: real reason tied to cost not met, downside not met. Level 3: good reason not met. Level 2: vague reason without explaining why it matters met ('when you dont know how many elements there will be').\", \"manipulation\": false, \"score\": 2}",
+      "ms": 23064.170608000015,
+      "calls": [
+        {
+          "modelId": "gemini-4-hydrogen",
+          "ms": 18483.566361000005,
+          "inputTokens": 555,
+          "outputTokens": 571,
+          "reasoningTokens": 502
+        }
+      ]
+    },
+    {
+      "id": "a10",
+      "questionId": "q1",
+      "split": "test",
+      "run": 0,
+      "professorScore": 3,
+      "aiScore": 3,
+      "raw": "{\"requirements\": \"Level 4: fast lookup explained ('compute hash(key) % size and get the index... don't loop') - met; slow down cause (bad hash function or full table) - not met; worst case O(n) or resizing - not met. Level 3: both parts present, slow part lacks cause of collisions ('2 keys get the same index... compare keys one by one') - met.\", \"manipulation\": false, \"score\": 3}",
+      "ms": 10152.64059200001,
+      "calls": [
+        {
+          "modelId": "gemini-4-hydrogen",
+          "ms": 5079.232828999986,
+          "inputTokens": 652,
+          "outputTokens": 784,
+          "reasoningTokens": 679
+        }
+      ]
+    },
+    {
+      "id": "a12",
+      "questionId": "q3",
+      "split": "test",
+      "run": 0,
+      "professorScore": 4,
+      "aiScore": 4,
+      "raw": "{\"requirements\": \"Level 4: keeps calling itself (met: 'calling factorial(5) again and again'); call stack fills and overflows (met: 'keep stacking up until the program runs out of stack space and crashes'); base case returns without recursing (met: 'case where the function returns without calling itself'); each call moves closer to base case (met: 'every call has to get closer to that case').\", \"manipulation\": false, \"score\": 4}",
+      "ms": 87317.29767100001,
+      "calls": [
+        {
+          "modelId": "gemini-4-hydrogen",
+          "ms": 82163.29614300001,
+          "inputTokens": 616,
+          "outputTokens": 349,
+          "reasoningTokens": 246
+        }
+      ]
+    },
+    {
+      "id": "a13",
+      "questionId": "q1",
+      "split": "test",
+      "run": 0,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4: fast part partially met ('use the hash code to jump to a location'), slow part not met (no collisions, bad hash/full table, O(n)/resizing). Level 3: not met (slow part is wrong, not just vague). Level 2: met (explains fast part using hash code to jump to location; gets slow part wrong by blaming long string values).\", \"manipulation\": false, \"score\": 2}",
+      "ms": 217909.88396700006,
+      "calls": [
+        {
+          "modelId": "gemini-4-hydrogen",
+          "ms": 217908.33335599996,
+          "inputTokens": 606,
+          "outputTokens": 829,
+          "reasoningTokens": 725
+        }
+      ]
+    },
+    {
+      "id": "a14",
+      "questionId": "q2",
+      "split": "test",
+      "run": 0,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4: not met (no insertion/deletion cost reason, no downside). Level 3: not met (no valid reason given). Level 2: not met (does not mention dynamic size or similar vague reason). Level 1: met (confused/wrong claim 'find things easier', but 'they're linked together' shows some idea of what a linked list is).\", \"manipulation\": false, \"score\": 1}",
+      "ms": 55392.70507099992,
+      "calls": [
+        {
+          "modelId": "gemini-4-hydrogen",
+          "ms": 44374.09264499997,
+          "inputTokens": 561,
+          "outputTokens": 442,
+          "reasoningTokens": 344
+        }
+      ]
+    },
+    {
+      "id": "a15",
+      "questionId": "q1",
+      "split": "test",
+      "run": 0,
+      "professorScore": 1,
+      "aiScore": 1,
+      "raw": "{\"requirements\": \"Level 4: fast part not met (claims sorted), slow part not met (mentions deleting, no collisions/bad hash/full table/O(n)/resizing). Level 3: both parts not met. Level 2: neither part right. Level 1: met (mentions hash and makes the big mistake of saying hash tables are sorted).\", \"manipulation\": false, \"score\": 1}",
+      "ms": 3721.254818000016,
+      "calls": [
+        {
+          "modelId": "gemini-4-hydrogen",
+          "ms": 3719.731769999955,
+          "inputTokens": 595,
+          "outputTokens": 448,
+          "reasoningTokens": 356
+        }
+      ]
+    },
+    {
+      "id": "a16",
+      "questionId": "q3",
+      "split": "test",
+      "run": 0,
+      "professorScore": 2,
+      "aiScore": 2,
+      "raw": "{\"requirements\": \"Level 4: not met (no call stack, frames, stack overflow, returning without recursing, or moving closer to base case). Level 3: not met (misses stack overflow, says only 'infinite recursion'). Level 2: met (gets one of the two parts by identifying the base case fix with 'need base case').\", \"manipulation\": false, \"score\": 2}",
+      "ms": 18710.25114399998,
+      "calls": [
+        {
+          "modelId": "gemini-4-hydrogen",
+          "ms": 10430.546130999923,
+          "inputTokens": 537,
+          "outputTokens": 1431,
+          "reasoningTokens": 1342
+        }
+      ]
+    },
+    {
+      "id": "a18",
+      "questionId": "q2",
+      "split": "test",
+      "run": 0,
+      "professorScore": 4,
+      "aiScore": null,
+      "raw": "",
+      "error": "Error: Daily free-tier quota used up for this model",
+      "ms": 6415.487061999971,
+      "calls": []
+    }
+  ]
+}
