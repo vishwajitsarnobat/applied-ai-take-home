@@ -15,11 +15,12 @@ const { values: args } = parseArgs({
     split: { type: "string", default: "all" }, // all | dev | test
     concurrency: { type: "string", default: "4" },
     limit: { type: "string" }, // grade at most this many answers (for models with a small daily quota)
+    answers: { type: "string", default: "data/answers.jsonl" }, // e.g. eval/adversarial.jsonl
   },
 });
 
 const questions = loadQuestions();
-const allAnswers = loadAnswers();
+const allAnswers = loadAnswers(args.answers);
 const split = splitOf(allAnswers);
 const answers = allAnswers
   .filter((a) => args.split === "all" || split.get(a.id) === args.split)
