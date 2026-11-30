@@ -14,13 +14,16 @@ const { values: args } = parseArgs({
     runs: { type: "string", default: "1" },
     split: { type: "string", default: "all" }, // all | dev | test
     concurrency: { type: "string", default: "4" },
+    limit: { type: "string" }, // grade at most this many answers (for models with a small daily quota)
   },
 });
 
 const questions = loadQuestions();
 const allAnswers = loadAnswers();
 const split = splitOf(allAnswers);
-const answers = allAnswers.filter((a) => args.split === "all" || split.get(a.id) === args.split);
+const answers = allAnswers
+  .filter((a) => args.split === "all" || split.get(a.id) === args.split)
+  .slice(0, args.limit ? Number(args.limit) : undefined);
 const runs = Number(args.runs);
 
 const jobs = Array.from({ length: runs }, (_, run) => answers.map((a) => ({ a, run }))).flat();
