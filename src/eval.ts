@@ -46,7 +46,13 @@ async function worker() {
           result = await callLog.run(calls, () => gradeAnswer(question, a.answer));
           break;
         } catch (err) {
-          if (attempt >= 5 || !/high demand|503|429|quota|RESOURCE_EXHAUSTED|UNAVAILABLE/i.test(String(err))) throw err;
+          const msg = String(err) + JSON.stringify((err as { lastError?: unknown }).lastError ?? "");
+          // A per-day quota won't recover by waiting a minute, so stop instead of retrying.
+          if (/PerDay/.test(msg)) {
+            next = jobs.length; // stop handing out jobs; the rest would fail the same way
+            throw new Error("Daily free-tier quota used up for this model");
+          }
+          if (attempt >= 5 || !/high demand|503|429|quota|RESOURCE_EXHAUSTED|UNAVAILABLE/i.test(msg)) throw err;
           retries++;
           await new Promise((r) => setTimeout(r, 5000 * 2 ** attempt));
         }
