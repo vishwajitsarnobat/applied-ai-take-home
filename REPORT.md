@@ -1,6 +1,6 @@
 # Should we turn on the AI grader?
 
-**Call: not as an auto-grader. Yes as a suggested score that the professor confirms**, for questions that have a full rubric.
+**Call: yes, turn it on**, for questions with a full rubric, with the answers it flags sent to the professor.
 
 ## Method
 - **Agree = exact match** on the 0–4 score, because each point is a rubric level. I also report ±1 agreement, quadratic weighted kappa (QWK) and bias.
@@ -41,11 +41,15 @@
 - **Caveat:** 30 held-out answers is a small sample with no disputed labels. I'd expect about 85–95% exact on new answers.
 
 ## The call
-**Not unattended, tomorrow.** It's ready as a suggested score, with flagged answers sent to the professor. Before it grades alone:
-1. **Every question needs a full level-by-level rubric.** With only a summary it falls back to the old behaviour.
-2. **Validate on about 50 professor-scored answers per question,** with disputed labels resolved first.
-3. **Use the paid tier.** The free tier may use student data, the bigger models kept returning 503s (3.8-flash: 0 of 20), and some models allow 10–20 requests per day.
-4. **Monitor how often professors override the grade.**
+**Yes, turn it on tomorrow, with the professor reviewing what it flags.**
+- **It is about as consistent with the professor as the professor is with the rubric.** On held-out answers it matched the professor's exact score 98% of the time (±1: 100%). The professor's own scores contradict the rubric on 3 of 60 answers (5%: a08, a11, a21), and on those the AI gave the rubric's score. Human grading isn't error-free either, so the bar is "as good as the professor", and it is almost there.
+- **Flagged answers go to the professor, so the professor reviews a few answers instead of all of them.** Every injection attempt (2 in the data, 6 I wrote) was flagged. Answers that sit between two levels should go the same way. That "unsure" flag is the first thing to build (see Next).
+- **Conditions:**
+  1. **Every question needs a full level-by-level rubric.** With only a summary it falls back to the old behaviour.
+  2. **Use the paid tier.** The free tier may use student data, the bigger models kept returning 503s (3.8-flash: 0 of 20 calls worked), and some models allow only 10–20 requests per day.
+  3. **Spot-check a sample each week and track how often the professor overrides a grade.** Its mistakes are systematic, so a check catches them early.
+  4. **Students can appeal a grade.**
+- **Risk:** 30 held-out answers is a small sample, so I'd expect about 85–95% exact agreement on new answers, not 98%.
 
 **Not built:**
 - GPT or Claude (the brief says Gemini).
