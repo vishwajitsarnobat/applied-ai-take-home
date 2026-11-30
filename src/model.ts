@@ -17,9 +17,9 @@ export type CallRecord = {
 // every model call that grade made (tokens + latency) without changing gradeAnswer's return shape.
 export const callLog = new AsyncLocalStorage<CallRecord[]>();
 
-// MODEL looks like "google:gemini-2.5-flash-lite". Change it in .env.
+// MODEL looks like "google:gemini-3.5-flash-lite". Change it in .env.
 export function getModel(): LanguageModel {
-  const spec = process.env.MODEL ?? "google:gemini-2.5-flash-lite";
+  const spec = process.env.MODEL ?? "google:gemini-3.5-flash-lite";
   const [provider, ...rest] = spec.split(":");
   const id = rest.join(":");
   if (!id) throw new Error(`MODEL should look like provider:model-id, got "${spec}"`);

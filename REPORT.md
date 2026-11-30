@@ -7,6 +7,7 @@
 - **Split:** 30 dev / 30 held-out answers, stratified by question and score. I tuned only on dev.
 - **Runs:** 3 runs per answer on `gemini-3.5-flash-lite`. The repo's default 2.5-flash-lite returns 404 for new API keys.
 - **Cost** is Google's paid list price. My runs were on the free tier.
+- Reproduce: `npm run eval -- --split test --runs 3 --tag v2` then `npm run report -- results/v2.json`; `--answers eval/adversarial.jsonl` for the injection set.
 
 ## Starting point (original grader)
 - **All 60 answers:** exact **49%**, ±1 90%, QWK 0.72, bias **+0.30** (too generous).
@@ -32,7 +33,7 @@
 | Before, 3.5-flash-lite | 53% | 97% | 0.85 | +0.34 | $0.23 | 2.6s / 8.4s |
 | **After, 3.5-flash-lite** | **98%** | 100% | 0.99 | −0.02 | $0.39 | 0.9s / 7.0s |
 | 3.1-flash-lite, before → after | 60% → 90% | 100% | 0.97 | −0.10 | $0.23 | 1.0s / 10.8s |
-| gemini-4-hydrogen, after | 9/9 | | | | $5.51 | 18.7s |
+| gemini-4-hydrogen, after (9-answer sample: free-tier daily quota) | 9/9 | | | | $5.51 | 18.7s |
 
 - **Dev split:** 44% → 80% exact, or 89% without the three suspect labels.
 - **Consistency:** 29/30 held-out answers got the same score on all 3 runs.
