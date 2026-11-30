@@ -1,5 +1,18 @@
 # Should we turn on the AI grader?
 
+> **My submission:** the findings, numbers and call are in [`REPORT.md`](REPORT.md).
+> Raw results behind every number are in [`results/`](results/README.md); viewing them needs no API key.
+>
+> ```bash
+> npm run report -- results/v2-test-3.5-flash-lite.json   # summary of a saved run (no API calls)
+> npm run eval -- --split test --runs 3 --tag v2           # re-grade the 30 held-out answers 3 times
+> npm run eval -- --answers eval/adversarial.jsonl         # the 6 hand-written injection answers
+> ```
+>
+> What I added: `src/metrics.ts` (agreement, kappa, bias), `src/split.ts` (fixed dev/held-out split),
+> `src/report.ts`, `src/pricing.ts`, token and latency logging in `src/model.ts`, and `eval/adversarial.jsonl`.
+> The original brief follows unchanged, except for the `src/eval.ts` line.
+
 Professors using Scholera want AI to grade short answers. We have a basic grader. It works, sort of.
 
 Your job is to find out how good it really is, make it better, and tell us whether a professor should turn it on.
@@ -12,7 +25,7 @@ There's no single right answer. We care more about how you figure things out tha
 - `data/rubric.md`: the rubric the professor used. Each answer is scored 0 to 4
 - `data/answers.jsonl`: 60 student answers, each with the professor's score
 - `src/grader.ts`: the grader we have today
-- `src/eval.ts`: grades every answer once and saves the results. That's all it does
+- `src/eval.ts`: grades the answers (`--runs`, `--split dev|test`, `--answers`) and saves every grade with tokens and latency
 - `tests/`: one small test, so you can see how testing works here
 
 ## Setup
